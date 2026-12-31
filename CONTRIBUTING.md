@@ -6,10 +6,12 @@ These rules apply to all contributors, with or without AI tools.
 
 1. Search the open issues for duplicates.
 2. Open an issue before you write code. This also applies to small bug fixes.
-3. Make a branch for the issue. Do not push to the default branch.
-4. Commit the code, the tests and the docs on the branch.
-5. Open a pull request (PR) to the default branch.
-6. A maintainer approves and merges the PR.
+3. Make sure that the issue has its [readiness value and time label](#readiness-and-time).
+4. Take the issue. Its `Readiness` must be `well-defined`.
+5. Make a branch for the issue. Do not push to the default branch.
+6. Commit the code, the tests and the docs on the branch.
+7. Open a pull request (PR) to the default branch.
+8. A maintainer approves and merges the PR.
 
 ## Issues
 
@@ -35,9 +37,30 @@ For a **change**, include the sections that apply:
 - **Decisions:** each choice, the alternatives that you rejected and the reason.
 - **Risks and trade-offs:** `[Risk] → Mitigation`.
 - **Impact:** code areas, config keys, APIs, dependencies and migration.
-- **Open questions:** only questions that cannot change the proposal. If one depends on another issue, write `Depends on #N`.
+- **Open questions:** questions without an answer. If one depends on another issue, write `Depends on #N`.
 
 Leave out a section that has nothing to say. Track progress with a checklist in the issue, not in a file.
+
+## Readiness and time
+
+Before implementation, each issue must have a `Readiness` value and one time label. If you cannot set them, ask a member of the organization.
+
+`Readiness` is an issue field, not a label. It is in the sidebar of the issue. See [ORGANIZATION_SETTINGS.md](ORGANIZATION_SETTINGS.md).
+
+| Readiness | Meaning | Who can act |
+| --- | --- | --- |
+| `open-questions` | The issue has questions without an answer. Do not implement it. | Only members of the organization answer the questions or update them. |
+| `well-defined` | All questions have an answer. The issue is ready for implementation. | Anyone who wants to contribute can take it. |
+
+A member of the organization changes `open-questions` to `well-defined` when no question is left without an answer. An issue without a `Readiness` value is not ready.
+
+Time labels give the estimated time to implement the issue:
+
+- `time: 1-minute`
+- `time: 1-hour`
+- `time: 5-hours`
+
+To take a `well-defined` issue, assign it to yourself. If GitHub does not let you, write a comment on the issue to say that you take it.
 
 ## Pull requests
 
